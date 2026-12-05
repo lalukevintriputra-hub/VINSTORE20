@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VINSTORE</title>
+<style>
+body{margin:0;background:#07111f;color:white;font-family:Arial}
+header{background:#111827;padding:20px;text-align:center;font-size:28px;font-weight:bold}
+.blue{color:#3b82f6}
+.box{background:#1e293b;margin:20px auto;padding:20px;border-radius:15px;max-width:900px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}
+.item{background:#334155;padding:15px;border-radius:10px;text-align:center}
+input,select{width:100%;padding:12px;margin:8px 0;background:#334155;color:white;border:0;border-radius:8px}
+button{width:100%;padding:15px;background:#10b981;border:0;border-radius:10px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>VIN<span class="blue">STORE</span></header>
+
+<div class="box">
+<h2>Pilih Game</h2>
+<div class="grid">
+<div class="item">Mobile Legends</div>
+<div class="item">Free Fire</div>
+<div class="item">PUBG</div>
+<div class="item">HOK</div>
+<div class="item">Valorant</div>
+</div>
+</div>
+
+<div class="box">
+<h2>Data Akun</h2>
+<input placeholder="User ID">
+<input placeholder="Server">
+</div>
+
+<div class="box">
+<h2>Nominal</h2>
+<div class="grid">
+<div class="item">86 Diamond<br>Rp20.000</div>
+<div class="item">172 Diamond<br>Rp40.000</div>
+</div>
+</div>
+
+<div class="box">
+<h2>Pembayaran</h2>
+<select><option>QRIS</option><option>DANA</option><option>Bank</option></select>
+<button onclick="window.open('https://wa.me/6287712954459')">Pesan WhatsApp</button>
+</div>
+
+</body>
+</html>
